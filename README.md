@@ -1,7 +1,7 @@
 # Accountable Digital Identity Architecture Specification
 Main specification repository
 
-To view the latest editor draft, see https://adia-spec.dev.digitaltrust.net/ADIA-overview.html
+To view the latest editor draft, see https://github.com/SecureIdentityAlliance/ADIA-specification/tree/v3-draft.
 
 
 The clone the repository locally:
